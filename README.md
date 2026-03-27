@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center"> :p </h1>
 
-<!--
-**asasdepapelmache/asasdepapelmache** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="https://i.imgur.com/ekqmvZA.gif">
 
-Here are some ideas to get you started:
+### about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> brazil  
+> 20 years old
+> cat lover  
+> probably listening to something  
+> or not  
+
+i'm not really trying to be a dev or anything  
+i just like creating stuff when i feel like it  
+
+---
+
+### things i touch sometimes
+
+- python  
+- javascript  
+- random web stuff  
+- bots / automation  
+- PHP  
+- SQL (lov sql)  
+- whatever i feel like at 3am  
+
+---
+
+### note
+
+don't expect consistency  
+this is more like a digital graveyard than a portfolio  
+
+---
+
+<p align="center">
+  :3
+</p>
