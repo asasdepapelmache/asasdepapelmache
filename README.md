@@ -11,10 +11,6 @@
 > probably researching something obscure  
 > or making something unnecessarily complicated  
 
-i'm not really trying to be a dev or anything  
-i just like experimenting, learning random things  
-and building stuff just for the sake of it  
-
 ---
 
 ### things i mess around with
